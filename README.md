@@ -1,4 +1,6 @@
 # PrimerLote-
+# Nombre: Jasso Jiménez Sergio Itan
+# Numero de cuenta: 324316348
 Primer lote de ejercicios
 1. Two sum
 El codigo usa dos for anidados para ir buscando un par de numeros que su suma den target y  usa un if para ver si ya encontro esa pareja y crea un arreglo parra guardar los indices donde se encuentran esos numeros. si no encuentra ninguno entonces regresa el arreglo vacio.
