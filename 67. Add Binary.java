@@ -1,4 +1,4 @@
-67. Add Binary
+//67. Add Binary
 class Solution {
     public String addBinary(String a, String b) {
         StringBuilder resultado = new StringBuilder();
