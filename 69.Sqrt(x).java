@@ -1,4 +1,4 @@
-69. Sqrt(x)
+//69. Sqrt(x)
 class Solution {
     public int mySqrt(int x) {
         long r = 0;
