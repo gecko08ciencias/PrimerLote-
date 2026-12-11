@@ -1,4 +1,4 @@
-14. Longest Common Prefix
+//14. Longest Common Prefix
 class Solution {
     public String repetidas(String a, String b){
 
