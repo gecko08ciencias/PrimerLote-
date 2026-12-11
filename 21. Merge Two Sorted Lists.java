@@ -1,4 +1,4 @@
-21.merge two sorted lists
+//21.merge two sorted lists
 class Solution {
     
     public ListNode mergeTwoLists(ListNode list1, ListNode list2) {
